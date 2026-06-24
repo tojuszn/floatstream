@@ -31,7 +31,7 @@ To change it: go to `brave://extensions/shortcuts`
 
 ## How it works
 
-FloatStream detects the video element on whatever tab you're on and triggers the browser's native Picture-in-Picture API — the same technology browsers use for their own PiP buttons. For Twitch specifically it directly invokes PiP on the authenticated video element, so your login session, Turbo status, and zero-ad experience carry over.
+FloatStream detects the video element on whatever tab you're on and triggers the browser's native Picture-in-Picture API which is the same technology browsers use for their own PiP buttons. For Twitch specifically it directly invokes PiP on the authenticated video element, so your login session, Turbo status, and zero-ad experience carry over.
 
 ## License
 
