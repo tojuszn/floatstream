@@ -14,7 +14,7 @@ By [tojuszn](https://github.com/tojuszn)
 - **Kick, Vimeo, and more** — automatic video detection
 - **Right-click** any page → "Float this video"
 - **Resizable** mini player window
-- No tracking, no analytics, no ads
+- No tracking, no analytics.
 
 ## Install
 
@@ -26,8 +26,6 @@ By [tojuszn](https://github.com/tojuszn)
 
 ### Keybind
 Default: `Alt+Shift+F`
-
-To change it: go to `brave://extensions/shortcuts`
 
 ## How it works
 
