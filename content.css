@@ -1,0 +1,159 @@
+/* FloatStream — injected styles */
+
+/* ── Shell ───────────────────────────────────────────── */
+#fs-shell {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  background: #0e0e10;
+  border-radius: 10px;
+  overflow: visible;
+  box-shadow:
+    0 12px 48px rgba(0,0,0,0.75),
+    0 0 0 1px rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  transition: box-shadow 0.2s;
+}
+
+#fs-shell:hover {
+  box-shadow:
+    0 16px 56px rgba(0,0,0,0.85),
+    0 0 0 1px rgba(145,71,255,0.35);
+}
+
+#fs-shell.fs-hidden {
+  display: none !important;
+}
+
+/* ── Toolbar ─────────────────────────────────────────── */
+#fs-toolbar {
+  all: initial;
+  display: flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 8px;
+  gap: 6px;
+  background: rgba(14,14,16,0.97);
+  cursor: grab;
+  border-radius: 10px 10px 0 0;
+  flex-shrink: 0;
+}
+
+#fs-toolbar:active { cursor: grabbing; }
+
+#fs-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #9147ff;
+  flex-shrink: 0;
+}
+
+#fs-label {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #adadb8;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fs-tbtn {
+  all: initial;
+  font-family: system-ui;
+  font-size: 13px;
+  color: #5a5a72;
+  cursor: pointer;
+  padding: 2px 5px;
+  border-radius: 4px;
+  line-height: 1;
+  transition: color 0.1s, background 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fs-tbtn:hover { color: #efeff1; background: rgba(255,255,255,0.08); }
+#fs-close:hover { color: #eb4d4b !important; }
+
+/* ── Video wrapper ───────────────────────────────────── */
+#fs-video-wrap {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 0 0 10px 10px;
+  background: #000;
+  min-height: 0;
+}
+
+#fs-video-wrap video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  display: block !important;
+  position: static !important;
+  border-radius: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* ── Resize handle ───────────────────────────────────── */
+#fs-resize {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 16px;
+  height: 16px;
+  cursor: se-resize;
+  z-index: 10;
+}
+
+#fs-resize::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  border-bottom: 2px solid rgba(255,255,255,0.25);
+  border-right: 2px solid rgba(255,255,255,0.25);
+  border-radius: 1px;
+}
+
+/* ── Toast notification ──────────────────────────────── */
+#fs-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  z-index: 2147483646;
+  background: rgba(20,20,24,0.95);
+  color: #efeff1;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.07);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+}
+
+#fs-toast.fs-toast-show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+#fs-toast-icon { font-size: 15px; }
