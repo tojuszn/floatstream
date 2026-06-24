@@ -1,6 +1,6 @@
 # FloatStream
 
-**Float any stream into a picture-in-picture mini player — stays on top as you browse.**
+**Float any stream into a picture-in-picture mini player**
 
 By [tojuszn](https://github.com/tojuszn)
 
@@ -8,7 +8,7 @@ By [tojuszn](https://github.com/tojuszn)
 
 ## Features
 
-- **One keybind** — `Alt+Shift+F` to float / restore
+- **One keybind** — `Alt+Shift+F` to float / restore float
 - **Twitch** — uses native PiP, stays on top of every window. Your account, subs, and Turbo carry over automatically
 - **YouTube** — browser PiP API, works on any video
 - **Kick, Vimeo, and more** — automatic video detection
@@ -20,9 +20,9 @@ By [tojuszn](https://github.com/tojuszn)
 
 ### From source (Brave / Chrome)
 1. Download and extract the zip
-2. Go to `brave://extensions/` or `chrome://extensions/`
+2. Go to `brave://extensions` or `chrome://extensions`
 3. Enable **Developer mode**
-4. Click **Load unpacked** → select the `floatstream/` folder
+4. Click **Load unpacked** → select the `floatstream` folder
 
 ### Keybind
 Default: `Alt+Shift+F`
