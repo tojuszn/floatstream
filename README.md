@@ -8,10 +8,10 @@ By [tojuszn](https://github.com/tojuszn)
 
 ## Features
 
-- **One keybind** — `Alt+Shift+F` to float / restore float
-- **Twitch** — uses native PiP, stays on top of every window. Your account, subs, and Turbo carry over automatically
-- **YouTube** — browser PiP API, works on any video
-- **Kick, Vimeo, and more** — automatic video detection
+- **One keybind**: `Alt+Shift+F` to float / restore float
+- **Twitch**: uses native PiP, stays on top of every window. Your account, subs, and Turbo carry over automatically
+- **YouTube**: browser PiP API, works on any video
+- **Kick, Vimeo, and more**: automatic video detection
 - **Right-click** any page → "Float this video"
 - **Resizable** mini player window
 - No tracking, no analytics.
