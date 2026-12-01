@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "FloatStream",
-  "version": "1.0.0",
+  "version": "1.1",
   "description": "Float any stream into a picture-in-picture mini player. Works on Twitch, YouTube, Kick and more with just a simple keybind",
   "author": "tojuszn",
   "homepage_url": "https://github.com/tojuszn/floatstream",
@@ -38,7 +38,7 @@
     "float-video": {
       "suggested_key": {
         "default": "Alt+Shift+F",
-        "mac": "Alt+Shift+F"
+        "mac": "Command+Shift+F"
       },
       "description": "Float the video on this tab into a mini player"
     }
