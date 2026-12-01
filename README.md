@@ -8,7 +8,7 @@ By [tojuszn](https://github.com/tojuszn)
 
 ## Features
 
-- **One keybind**: `Alt+Shift+F` to float / restore float
+- **Keyboard shortcut** - Float or restore the current video with `Shift + Command + F` on Mac or `Alt + Shift + F` on Windows and Linux.
 - **Twitch**: uses native PiP, stays on top of every window. Your account, subs, and Turbo carry over automatically
 - **YouTube**: browser PiP API, works on any video
 - **Kick, Vimeo, and more**: automatic video detection
@@ -19,13 +19,18 @@ By [tojuszn](https://github.com/tojuszn)
 ## Install
 
 ### From source (Brave / Chrome)
+
 1. Download and extract the zip
 2. Go to `brave://extensions` or `chrome://extensions`
 3. Enable **Developer mode**
 4. Click **Load unpacked** → select the `floatstream` folder
 
-### Keybind
-Default: `Alt+Shift+F`
+### Keyboard shortcuts
+
+| Platform | Default shortcut |
+| --- | --- |
+| Mac | `Shift + Command + F` |
+| Windows and Linux | `Alt + Shift + F` |
 
 ## How it works
 

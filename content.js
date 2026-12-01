@@ -1,4 +1,4 @@
-// FloatStream content script v1.0.0
+// FloatStream content script v1.1
 // Twitch: native PiP | YouTube/others: browser PiP API
 // Respects per-platform toggles set in popup
 
@@ -16,6 +16,9 @@
   let isDragging = false, isResizing = false;
   let dragOffX = 0, dragOffY = 0;
   let resizeStartX = 0, resizeStartY = 0, resizeStartW = 0, resizeStartH = 0;
+
+  const isMac = /^Mac/i.test(navigator.userAgentData?.platform || navigator.platform);
+  const shortcutLabel = isMac ? '⌘+Shift+F' : 'Alt+Shift+F';
 
   const DEFAULTS = { w: 420, h: 260, right: 16, bottom: 16 };
 
@@ -175,7 +178,7 @@
     wrap.appendChild(vid);
     vid.style.cssText += ';width:100%!important;height:100%!important;object-fit:contain!important;position:static!important;';
     if (vid.paused) vid.play().catch(() => {});
-    toast('▶', 'Floating — Alt+Shift+F to restore');
+    toast('▶', `Floating — ${shortcutLabel} to restore`);
   }
 
   function buildShell() {
@@ -297,7 +300,8 @@
   chrome.runtime.onMessage.addListener(msg => { if (msg.action==='float') floatVideo(); });
 
   document.addEventListener('keydown', e => {
-    if (e.altKey && e.shiftKey && !e.ctrlKey && !e.metaKey && e.key.toLowerCase() === 'f') {
+    const matchesModifier = isMac ? e.metaKey && !e.altKey : e.altKey && !e.metaKey;
+    if (matchesModifier && e.shiftKey && !e.ctrlKey && e.key.toLowerCase() === 'f') {
       const a = document.activeElement;
       if (a && (a.tagName==='INPUT' || a.tagName==='TEXTAREA' || a.isContentEditable)) return;
       e.preventDefault();

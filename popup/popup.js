@@ -1,4 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const isMac = /^Mac/i.test(navigator.userAgentData?.platform || navigator.platform);
+  if (isMac) document.getElementById('shortcutHint').textContent = '⌘+Shift+F';
+
   const platforms = ['twitch', 'youtube', 'kick', 'other'];
 
   // ── Platform toggles ─────────────────────────────────────────
